@@ -1,0 +1,16 @@
+{
+  "project_title": "Designing a Fairness Evaluation and Bias Mitigation Framework for Criminal Justice Recidivism Prediction",
+  "student_id": "000933128",
+  "primary_dataset": "compas-scores-two-years",
+  "target": "two_year_recid",
+  "protected_attributes": [
+    "race",
+    "sex"
+  ],
+  "selected_baseline_model": "Gradient Boosting",
+  "random_state": 42,
+  "training_rows": 5771,
+  "testing_rows": 1443,
+  "predictor_count": 17,
+  "created_at": "2026-07-28T18:44:52.785900"
+}
